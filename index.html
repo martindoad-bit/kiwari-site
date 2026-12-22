@@ -16,12 +16,23 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<style>
+  .trial-mobile, .contact-mobile { display: none }
+  @media (max-width: 760px) {
+    header.site .wrap { gap: 6px 12px }
+    header.site .contact-mobile { display: inline-block }
+    header.site .trial-mobile { display: inline-block; margin-left: auto; padding: 9px 14px; font-size: 15px }
+    header.site nav.main { order: 3; width: 100%; gap: 2px 14px; font-size: 14px }
+    header.site > .wrap > a[href="#contact"] { display: none }
+  }
+</style>
 </head>
 <body>
 
 <header class="site">
   <div class="wrap">
     <a class="brand" href="./" aria-label="Kiwari トップ"><img src="assets/logo.svg" width="141" height="40" alt="Kiwari"></a>
+    <a class="btn trial-mobile" href="https://demo.kiwari-ai.jp/" target="_blank" rel="noopener">体験版を開く</a>
     <nav class="main" aria-label="メインメニュー">
       <a href="#concept">Kiwari とは</a>
       <a href="#features">機能</a>
@@ -29,6 +40,7 @@
       <a href="#custom">カスタマイズ</a>
       <a href="#price">料金</a>
       <a href="#company">会社概要</a>
+      <a class="contact-mobile" href="#contact">お問い合わせ</a>
     </nav>
     <a class="btn" href="#contact" style="padding:9px 18px;font-size:15px">お問い合わせ</a>
   </div>
